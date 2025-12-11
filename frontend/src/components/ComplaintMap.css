@@ -1,0 +1,204 @@
+.complaint-map-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+.map-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.map-header h3 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 1.5rem;
+}
+
+.map-filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.map-filters button {
+    padding: 8px 16px;
+    border: 2px solid #e2e8f0;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.map-filters button:hover {
+    background: #f8fafc;
+    transform: translateY(-1px);
+}
+
+.map-filters button.active {
+    background: #4F46E5;
+    color: white;
+    border-color: #4F46E5;
+}
+
+.map-filters button.pending {
+    border-color: #ef4444;
+}
+
+.map-filters button.pending.active {
+    background: #ef4444;
+    border-color: #ef4444;
+}
+
+.map-filters button.assigned {
+    border-color: #eab308;
+}
+
+.map-filters button.assigned.active {
+    background: #eab308;
+    border-color: #eab308;
+}
+
+.map-filters button.resolved {
+    border-color: #22c55e;
+}
+
+.map-filters button.resolved.active {
+    background: #22c55e;
+    border-color: #22c55e;
+}
+
+.map-loading {
+    text-align: center;
+    padding: 40px;
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+.complaint-popup {
+    min-width: 250px;
+}
+
+.complaint-popup h4 {
+    margin: 0 0 10px 0;
+    color: #1e293b;
+    font-size: 1.1rem;
+}
+
+.complaint-popup p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+.complaint-popup .description {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #e2e8f0;
+    font-style: italic;
+    color: #64748b;
+}
+
+.status-badge {
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.status-badge.pending {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status-badge.assigned,
+.status-badge.in {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-badge.resolved {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.map-legend {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.map-legend h4 {
+    margin: 0 0 10px 0;
+    color: #1e293b;
+    font-size: 1rem;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+.legend-dot {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.legend-dot.pending {
+    background: #ef4444;
+}
+
+.legend-dot.assigned {
+    background: #eab308;
+}
+
+.legend-dot.resolved {
+    background: #22c55e;
+}
+
+.custom-marker {
+    background: none;
+    border: none;
+}
+
+/* Leaflet popup customization */
+.leaflet-popup-content-wrapper {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.leaflet-popup-tip {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+    .map-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .map-filters {
+        width: 100%;
+    }
+
+    .map-filters button {
+        flex: 1;
+        min-width: 120px;
+    }
+}

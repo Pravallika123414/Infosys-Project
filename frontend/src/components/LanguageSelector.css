@@ -1,0 +1,31 @@
+.language-selector {
+    display: inline-block;
+}
+
+.language-dropdown {
+    padding: 8px 16px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #1e293b;
+    outline: none;
+}
+
+.language-dropdown:hover {
+    border-color: #4F46E5;
+    box-shadow: 0 2px 8px rgba(79, 70, 229, 0.1);
+}
+
+.language-dropdown:focus {
+    border-color: #4F46E5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.language-dropdown option {
+    padding: 10px;
+    font-size: 1rem;
+}

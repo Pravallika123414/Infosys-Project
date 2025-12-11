@@ -1,0 +1,101 @@
+{
+    "nav": {
+        "dashboard": "डैशबोर्ड",
+        "complaints": "शिकायतें",
+        "myComplaints": "मेरी शिकायतें",
+        "submitComplaint": "शिकायत दर्ज करें",
+        "profile": "प्रोफ़ाइल",
+        "logout": "लॉग आउट",
+        "announcements": "घोषणाएं"
+    },
+    "complaint": {
+        "submit": "शिकायत दर्ज करें",
+        "title": "शीर्षक",
+        "titlePlaceholder": "अपनी शिकायत का संक्षिप्त शीर्षक",
+        "description": "विवरण",
+        "descriptionPlaceholder": "अपनी शिकायत का विस्तार से वर्णन करें...",
+        "category": "श्रेणी",
+        "subcategory": "उप-श्रेणी",
+        "selectCategory": "एक श्रेणी चुनें",
+        "selectSubcategory": "एक उप-श्रेणी चुनें",
+        "location": "स्थान",
+        "locationPlaceholder": "स्थान दर्ज करें",
+        "uploadImage": "छवि अपलोड करें (वैकल्पिक)",
+        "submitButton": "शिकायत दर्ज करें",
+        "submitting": "जमा किया जा रहा है...",
+        "voiceInput": "आवाज इनपुट"
+    },
+    "status": {
+        "pending": "लंबित",
+        "assigned": "सौंपा गया",
+        "inProgress": "प्रगति में",
+        "resolved": "हल हो गया",
+        "all": "सभी"
+    },
+    "priority": {
+        "low": "कम",
+        "normal": "सामान्य",
+        "high": "उच्च",
+        "critical": "गंभीर"
+    },
+    "emergency": {
+        "sos": "आपातकालीन SOS",
+        "title": "आपातकालीन SOS",
+        "warning": "यह अधिकारियों को तत्काल अलर्ट भेजेगा। केवल वास्तविक आपात स्थिति के लिए उपयोग करें।",
+        "selectType": "आपातकालीन प्रकार चुनें:",
+        "electricPole": "बिजली का खंभा",
+        "roadAccident": "सड़क दुर्घटना",
+        "fire": "आग",
+        "waterBurst": "पानी का पाइप फटना",
+        "additionalDetails": "अतिरिक्त विवरण (वैकल्पिक):",
+        "sendAlert": "आपातकालीन अलर्ट भेजें",
+        "sending": "अलर्ट भेजा जा रहा है...",
+        "cancel": "रद्द करें",
+        "emergencyNumbers": "तत्काल जीवन-घातक आपात स्थिति के लिए, कॉल करें:",
+        "police": "पुलिस: 100",
+        "fireService": "अग्निशमन: 101",
+        "ambulance": "एम्बुलेंस: 108"
+    },
+    "profile": {
+        "edit": "प्रोफ़ाइल संपादित करें",
+        "name": "नाम",
+        "email": "ईमेल",
+        "phone": "फ़ोन नंबर",
+        "newPassword": "नया पासवर्ड (वर्तमान रखने के लिए खाली छोड़ें)",
+        "confirmPassword": "नए पासवर्ड की पुष्टि करें",
+        "saveChanges": "परिवर्तन सहेजें",
+        "cancel": "रद्द करें"
+    },
+    "feedback": {
+        "title": "प्रतिक्रिया दें",
+        "rating": "रेटिंग",
+        "comment": "टिप्पणी",
+        "commentPlaceholder": "अपना अनुभव साझा करें...",
+        "submit": "प्रतिक्रिया जमा करें"
+    },
+    "messages": {
+        "success": "सफलता!",
+        "error": "त्रुटि!",
+        "complaintSubmitted": "शिकायत सफलतापूर्वक दर्ज की गई!",
+        "profileUpdated": "प्रोफ़ाइल सफलतापूर्वक अपडेट किया गया!",
+        "feedbackSubmitted": "आपकी प्रतिक्रिया के लिए धन्यवाद!",
+        "emergencyAlertSent": "आपातकालीन अलर्ट भेजा गया! मदद आ रही है।",
+        "passwordMismatch": "पासवर्ड मेल नहीं खाते!",
+        "fillAllFields": "कृपया सभी आवश्यक फ़ील्ड भरें",
+        "locationRequired": "आपातकालीन अलर्ट के लिए स्थान आवश्यक है"
+    },
+    "common": {
+        "loading": "लोड हो रहा है...",
+        "noData": "कोई डेटा उपलब्ध नहीं",
+        "close": "बंद करें",
+        "view": "देखें",
+        "edit": "संपादित करें",
+        "delete": "हटाएं",
+        "assign": "सौंपें",
+        "resolve": "हल करें",
+        "welcome": "स्वागत है",
+        "search": "खोजें",
+        "filter": "फ़िल्टर",
+        "sort": "क्रमबद्ध करें"
+    }
+}

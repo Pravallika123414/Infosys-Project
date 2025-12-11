@@ -1,0 +1,101 @@
+{
+    "nav": {
+        "dashboard": "Dashboard",
+        "complaints": "Complaints",
+        "myComplaints": "My Complaints",
+        "submitComplaint": "Submit Complaint",
+        "profile": "Profile",
+        "logout": "Logout",
+        "announcements": "Announcements"
+    },
+    "complaint": {
+        "submit": "Submit Complaint",
+        "title": "Title",
+        "titlePlaceholder": "Brief title of your complaint",
+        "description": "Description",
+        "descriptionPlaceholder": "Describe your complaint in detail...",
+        "category": "Category",
+        "subcategory": "Subcategory",
+        "selectCategory": "Select a category",
+        "selectSubcategory": "Select a subcategory",
+        "location": "Location",
+        "locationPlaceholder": "Enter location",
+        "uploadImage": "Upload Image (Optional)",
+        "submitButton": "Submit Complaint",
+        "submitting": "Submitting...",
+        "voiceInput": "Voice Input"
+    },
+    "status": {
+        "pending": "Pending",
+        "assigned": "Assigned",
+        "inProgress": "In Progress",
+        "resolved": "Resolved",
+        "all": "All"
+    },
+    "priority": {
+        "low": "Low",
+        "normal": "Normal",
+        "high": "High",
+        "critical": "Critical"
+    },
+    "emergency": {
+        "sos": "Emergency SOS",
+        "title": "EMERGENCY SOS",
+        "warning": "This will send an immediate alert to authorities. Use only for genuine emergencies.",
+        "selectType": "Select Emergency Type:",
+        "electricPole": "Electric Pole",
+        "roadAccident": "Road Accident",
+        "fire": "Fire",
+        "waterBurst": "Water Burst",
+        "additionalDetails": "Additional Details (Optional):",
+        "sendAlert": "SEND EMERGENCY ALERT",
+        "sending": "SENDING ALERT...",
+        "cancel": "Cancel",
+        "emergencyNumbers": "For immediate life-threatening emergencies, call:",
+        "police": "Police: 100",
+        "fireService": "Fire: 101",
+        "ambulance": "Ambulance: 108"
+    },
+    "profile": {
+        "edit": "Edit Profile",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone Number",
+        "newPassword": "New Password (leave blank to keep current)",
+        "confirmPassword": "Confirm New Password",
+        "saveChanges": "Save Changes",
+        "cancel": "Cancel"
+    },
+    "feedback": {
+        "title": "Provide Feedback",
+        "rating": "Rating",
+        "comment": "Comment",
+        "commentPlaceholder": "Share your experience...",
+        "submit": "Submit Feedback"
+    },
+    "messages": {
+        "success": "Success!",
+        "error": "Error!",
+        "complaintSubmitted": "Complaint submitted successfully!",
+        "profileUpdated": "Profile updated successfully!",
+        "feedbackSubmitted": "Thank you for your feedback!",
+        "emergencyAlertSent": "EMERGENCY ALERT SENT! Help is on the way.",
+        "passwordMismatch": "Passwords do not match!",
+        "fillAllFields": "Please fill all required fields",
+        "locationRequired": "Location is required for emergency alerts"
+    },
+    "common": {
+        "loading": "Loading...",
+        "noData": "No data available",
+        "close": "Close",
+        "view": "View",
+        "edit": "Edit",
+        "delete": "Delete",
+        "assign": "Assign",
+        "resolve": "Resolve",
+        "welcome": "Welcome",
+        "search": "Search",
+        "filter": "Filter",
+        "sort": "Sort"
+    }
+}

@@ -1,0 +1,160 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.civicpulse:civicpulse >----------------------
+[INFO] Building civicpulse 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.1.0:run (default-cli) > test-compile @ civicpulse >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ civicpulse ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ civicpulse ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 47 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ civicpulse ---
+[INFO] skip non existing resourceDirectory C:\Users\Prava\Desktop\Project\Infosys Project\Infosys Project\civicpulse\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ civicpulse ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.1.0:run (default-cli) < test-compile @ civicpulse <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.1.0:run (default-cli) @ civicpulse ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.0)
+
+2025-12-04T16:01:37.187+05:30  INFO 19136 --- [           main] com.civicpulse.CivicPulseApplication     : Starting CivicPulseApplication using Java 25.0.1 with PID 19136 (C:\Users\Prava\Desktop\Project\Infosys Project\Infosys Project\civicpulse\backend\target\classes started by Prava in C:\Users\Prava\Desktop\Project\Infosys Project\Infosys Project\civicpulse\backend)
+2025-12-04T16:01:37.191+05:30 DEBUG 19136 --- [           main] com.civicpulse.CivicPulseApplication     : Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-12-04T16:01:37.192+05:30  INFO 19136 --- [           main] com.civicpulse.CivicPulseApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-12-04T16:01:37.947+05:30  INFO 19136 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2025-12-04T16:01:38.007+05:30  INFO 19136 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 4 MongoDB repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/C:/Users/Prava/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.8/tomcat-embed-core-10.1.8.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2025-12-04T16:01:38.976+05:30  INFO 19136 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-12-04T16:01:38.987+05:30  INFO 19136 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-04T16:01:38.988+05:30  INFO 19136 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-12-04T16:01:39.110+05:30  INFO 19136 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-04T16:01:39.110+05:30  INFO 19136 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1829 ms
+2025-12-04T16:01:39.295+05:30  INFO 19136 --- [           main] org.mongodb.driver.client                : MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync|spring-boot", "version": "4.9.1"}, "os": {"type": "Windows", "name": "Windows 11", "architecture": "amd64", "version": "10.0"}, "platform": "Java/Oracle Corporation/25.0.1+8-LTS-27"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=null, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=null, streamFactoryFactory=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@3138953b, com.mongodb.Jep395RecordCodecProvider@27df95e]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[localhost:27017], srvServiceName=mongodb, mode=SINGLE, requiredClusterType=UNKNOWN, requiredReplicaSetName='null', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='30000 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, sendBufferSize=0}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, sendBufferSize=0}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=false, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, contextProvider=null}
+2025-12-04T16:01:39.316+05:30  INFO 19136 --- [localhost:27017] org.mongodb.driver.cluster               : Exception in monitor thread while connecting to server localhost:27017
+
+com.mongodb.MongoSocketOpenException: Exception opening socket
+	at com.mongodb.internal.connection.SocketStream.open(SocketStream.java:73) ~[mongodb-driver-core-4.9.1.jar:na]
+	at com.mongodb.internal.connection.InternalStreamConnection.open(InternalStreamConnection.java:204) ~[mongodb-driver-core-4.9.1.jar:na]
+	at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitorRunnable.lookupServerDescription(DefaultServerMonitor.java:199) ~[mongodb-driver-core-4.9.1.jar:na]
+	at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitorRunnable.run(DefaultServerMonitor.java:159) ~[mongodb-driver-core-4.9.1.jar:na]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:543) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:659) ~[na:na]
+	at com.mongodb.internal.connection.SocketStreamHelper.initialize(SocketStreamHelper.java:107) ~[mongodb-driver-core-4.9.1.jar:na]
+	at com.mongodb.internal.connection.SocketStream.initializeSocket(SocketStream.java:82) ~[mongodb-driver-core-4.9.1.jar:na]
+	at com.mongodb.internal.connection.SocketStream.open(SocketStream.java:68) ~[mongodb-driver-core-4.9.1.jar:na]
+	... 4 common frames omitted
+
+2025-12-04T16:01:39.516+05:30 DEBUG 19136 --- [           main] .m.c.i.MongoPersistentEntityIndexCreator : Analyzing class class com.civicpulse.model.Announcement for index information
+2025-12-04T16:01:39.524+05:30 DEBUG 19136 --- [           main] .m.c.i.MongoPersistentEntityIndexCreator : Analyzing class class com.civicpulse.model.User for index information
+2025-12-04T16:01:39.524+05:30 DEBUG 19136 --- [           main] .m.c.i.MongoPersistentEntityIndexCreator : Analyzing class class com.civicpulse.model.Comment for index information
+2025-12-04T16:01:39.525+05:30 DEBUG 19136 --- [           main] .m.c.i.MongoPersistentEntityIndexCreator : Analyzing class class com.civicpulse.model.Complaint for index information
+2025-12-04T16:01:39.689+05:30 DEBUG 19136 --- [           main] c.c.security.JwtAuthenticationFilter     : Filter 'jwtAuthenticationFilter' configured for use
+Twilio credentials not found or are placeholders. SMS will not be sent.
+Uploads directory initialized at: C:\Users\Prava\Desktop\Project\Infosys Project\Infosys Project\civicpulse\backend\uploads
+2025-12-04T16:01:40.048+05:30  INFO 19136 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7ac48f05, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7af1d072, org.springframework.security.web.context.SecurityContextHolderFilter@3c33fcf8, org.springframework.security.web.header.HeaderWriterFilter@7f2b39a, org.springframework.web.filter.CorsFilter@27ffd9f8, org.springframework.security.web.authentication.logout.LogoutFilter@1cde374, com.civicpulse.security.JwtAuthenticationFilter@647b9364, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@716f94c1, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1d99ee1b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@642c6461, org.springframework.security.web.session.SessionManagementFilter@259287ac, org.springframework.security.web.access.ExceptionTranslationFilter@478967eb, org.springframework.security.web.access.intercept.AuthorizationFilter@799f354a]
+2025-12-04T16:01:40.221+05:30  INFO 19136 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-12-04T16:01:40.227+05:30  INFO 19136 --- [           main] com.civicpulse.CivicPulseApplication     : Started CivicPulseApplication in 3.759 seconds (process running for 4.616)
+2025-12-04T16:04:48.467+05:30  INFO 19136 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-04T16:04:48.476+05:30  INFO 19136 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-04T16:04:48.507+05:30  INFO 19136 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 30 ms
+2025-12-04T16:04:49.062+05:30 DEBUG 19136 --- [nio-8080-exec-5] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "email" : "pravalikaboya3@gmail.com"}, Fields: {}, Sort: {}
+2025-12-04T16:04:49.088+05:30 DEBUG 19136 --- [nio-8080-exec-5] o.s.data.mongodb.core.MongoTemplate      : find using query: { "email" : "pravalikaboya3@gmail.com"} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:04:49.125+05:30  INFO 19136 --- [nio-8080-exec-5] org.mongodb.driver.cluster               : Cluster description not yet available. Waiting for 30000 ms before timing out
+2025-12-04T16:05:49.664+05:30  INFO 19136 --- [localhost:27017] org.mongodb.driver.cluster               : Monitor thread successfully connected to server with description ServerDescription{address=localhost:27017, type=STANDALONE, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=78590200}
+2025-12-04T16:07:21.205+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "email" : "pravalikaboya3@gmail.com"}, Fields: {}, Sort: {}
+2025-12-04T16:07:21.221+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.data.mongodb.core.MongoTemplate      : find using query: { "email" : "pravalikaboya3@gmail.com"} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:07:21.853+05:30 DEBUG 19136 --- [nio-8080-exec-2] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "role" : "officer"}, Fields: {}, Sort: {}
+2025-12-04T16:07:21.857+05:30 DEBUG 19136 --- [nio-8080-exec-2] o.s.data.mongodb.core.MongoTemplate      : find using query: { "role" : "officer"} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:07:21.862+05:30 DEBUG 19136 --- [nio-8080-exec-7] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: {}, Fields: {}, Sort: { "createdAt" : -1}
+2025-12-04T16:07:21.864+05:30 DEBUG 19136 --- [nio-8080-exec-7] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Announcement in collection: announcements
+2025-12-04T16:07:21.866+05:30 DEBUG 19136 --- [nio-8080-exec-3] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:07:21.867+05:30 DEBUG 19136 --- [nio-8080-exec-4] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:21.867+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:21.890+05:30 DEBUG 19136 --- [io-8080-exec-10] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "role" : "officer"}, Fields: {}, Sort: {}
+2025-12-04T16:07:21.890+05:30 DEBUG 19136 --- [nio-8080-exec-8] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: {}, Fields: {}, Sort: { "createdAt" : -1}
+2025-12-04T16:07:21.892+05:30 DEBUG 19136 --- [io-8080-exec-10] o.s.data.mongodb.core.MongoTemplate      : find using query: { "role" : "officer"} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:07:21.892+05:30 DEBUG 19136 --- [nio-8080-exec-8] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Announcement in collection: announcements
+2025-12-04T16:07:21.901+05:30 DEBUG 19136 --- [nio-8080-exec-1] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:07:21.920+05:30 DEBUG 19136 --- [nio-8080-exec-5] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:21.933+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:21.939+05:30 DEBUG 19136 --- [nio-8080-exec-7] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:21.942+05:30 DEBUG 19136 --- [nio-8080-exec-2] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:21.982+05:30 DEBUG 19136 --- [nio-8080-exec-3] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:21.992+05:30 DEBUG 19136 --- [io-8080-exec-10] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:22.002+05:30 DEBUG 19136 --- [nio-8080-exec-8] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:22.010+05:30 DEBUG 19136 --- [nio-8080-exec-1] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:07:40.239+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "complaintId" : "692e9335ab341c4b07f2337c"}, Fields: {}, Sort: { "createdAt" : 1}
+2025-12-04T16:07:40.241+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.data.mongodb.core.MongoTemplate      : find using query: { "complaintId" : "692e9335ab341c4b07f2337c"} fields: Document{{}} for class: class com.civicpulse.model.Comment in collection: comments
+2025-12-04T16:08:08.101+05:30 DEBUG 19136 --- [nio-8080-exec-1] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "email" : "bpravallika0105@gmail.com"}, Fields: {}, Sort: {}
+2025-12-04T16:08:08.103+05:30 DEBUG 19136 --- [nio-8080-exec-1] o.s.data.mongodb.core.MongoTemplate      : find using query: { "email" : "bpravallika0105@gmail.com"} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:08:08.426+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:08.448+05:30 DEBUG 19136 --- [nio-8080-exec-5] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:08.492+05:30 DEBUG 19136 --- [nio-8080-exec-2] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:08.500+05:30 DEBUG 19136 --- [nio-8080-exec-7] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:12.150+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "userId" : "692e9046ab341c4b07f2337a"}, Fields: {}, Sort: {}
+2025-12-04T16:08:12.152+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.data.mongodb.core.MongoTemplate      : find using query: { "userId" : "692e9046ab341c4b07f2337a"} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:18.124+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:18.179+05:30 DEBUG 19136 --- [nio-8080-exec-5] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:25.860+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "userId" : "692e9046ab341c4b07f2337a"}, Fields: {}, Sort: {}
+2025-12-04T16:08:25.862+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.data.mongodb.core.MongoTemplate      : find using query: { "userId" : "692e9046ab341c4b07f2337a"} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:29.667+05:30 DEBUG 19136 --- [nio-8080-exec-8] o.s.data.mongodb.core.MongoTemplate      : findOne using query: { "id" : "692ea042ab341c4b07f2337d"} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:29.732+05:30 DEBUG 19136 --- [nio-8080-exec-8] o.s.data.mongodb.core.MongoTemplate      : Saving Document containing fields: [_id, title, description, category, location, imageUrl, userId, status, priority, createdAt, updatedAt, _class]
+2025-12-04T16:08:32.153+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "userId" : "692e9046ab341c4b07f2337a"}, Fields: {}, Sort: {}
+2025-12-04T16:08:32.155+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.data.mongodb.core.MongoTemplate      : find using query: { "userId" : "692e9046ab341c4b07f2337a"} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:45.985+05:30 DEBUG 19136 --- [nio-8080-exec-2] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:46.024+05:30 DEBUG 19136 --- [nio-8080-exec-4] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:54.654+05:30 DEBUG 19136 --- [nio-8080-exec-3] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:08:54.700+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:10:35.894+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "email" : "bpravallika0105@gmail.com"}, Fields: {}, Sort: {}
+2025-12-04T16:10:35.900+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.data.mongodb.core.MongoTemplate      : find using query: { "email" : "bpravallika0105@gmail.com"} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:10:35.953+05:30 DEBUG 19136 --- [nio-8080-exec-5] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "email" : "bpravallika0105@gmail.com"}, Fields: {}, Sort: {}
+2025-12-04T16:10:35.956+05:30 DEBUG 19136 --- [nio-8080-exec-5] o.s.data.mongodb.core.MongoTemplate      : find using query: { "email" : "bpravallika0105@gmail.com"} fields: Document{{}} for class: class com.civicpulse.model.User in collection: users
+2025-12-04T16:10:36.003+05:30 DEBUG 19136 --- [nio-8080-exec-2] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:10:36.033+05:30 DEBUG 19136 --- [nio-8080-exec-4] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:10:36.082+05:30 DEBUG 19136 --- [nio-8080-exec-7] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:10:36.091+05:30 DEBUG 19136 --- [nio-8080-exec-3] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:10:44.452+05:30 DEBUG 19136 --- [io-8080-exec-10] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:10:44.496+05:30 DEBUG 19136 --- [nio-8080-exec-8] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:10:46.282+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "userId" : "692e9046ab341c4b07f2337a"}, Fields: {}, Sort: {}
+2025-12-04T16:10:46.285+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.data.mongodb.core.MongoTemplate      : find using query: { "userId" : "692e9046ab341c4b07f2337a"} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:14:05.179+05:30 DEBUG 19136 --- [nio-8080-exec-2] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:14:05.275+05:30 DEBUG 19136 --- [nio-8080-exec-4] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:14:11.124+05:30 DEBUG 19136 --- [nio-8080-exec-3] o.s.d.m.r.query.MongoQueryCreator        : Created query Query: { "userId" : "692e9046ab341c4b07f2337a"}, Fields: {}, Sort: {}
+2025-12-04T16:14:11.129+05:30 DEBUG 19136 --- [nio-8080-exec-3] o.s.data.mongodb.core.MongoTemplate      : find using query: { "userId" : "692e9046ab341c4b07f2337a"} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:16:51.439+05:30 DEBUG 19136 --- [nio-8080-exec-6] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:16:51.474+05:30 DEBUG 19136 --- [io-8080-exec-10] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:16:51.591+05:30 DEBUG 19136 --- [nio-8080-exec-8] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:16:51.616+05:30 DEBUG 19136 --- [nio-8080-exec-9] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:17:04.268+05:30 DEBUG 19136 --- [nio-8080-exec-4] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints
+2025-12-04T16:17:04.289+05:30 DEBUG 19136 --- [nio-8080-exec-7] o.s.data.mongodb.core.MongoTemplate      : find using query: {} fields: Document{{}} for class: class com.civicpulse.model.Complaint in collection: complaints

@@ -1,0 +1,23 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/civicpulse
+      database: civicpulse
+      auto-index-creation: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+cors:
+  allowed-origins: "*"
+
+logging:
+  level:
+    com.civicpulse: DEBUG
+    org.springframework.data.mongodb: DEBUG
